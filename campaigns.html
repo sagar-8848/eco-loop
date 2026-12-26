@@ -4,135 +4,233 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Campaigns &amp; Events | EcoLoop</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
-    <header>
-      <div class="logo">
-        <a href="index.html">
-          <img src="images/logo.png" alt="EcoLoop Leaf and Recycle Logo" />
-          <span>EcoLoop</span>
-        </a>
-      </div>
-      <nav aria-label="Main Navigation">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="42" height="42" />
+        <span>EcoLoop</span>
+      </a>
+      <button
+        class="menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" aria-label="Main Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="why-recycle.html">Why Recycle</a></li>
           <li><a href="guide.html">Recycling Guide</a></li>
-          <li><a href="campaigns.html" class="active">Campaigns</a></li>
+          <li><a href="campaigns.html" aria-current="page">Campaigns</a></li>
           <li><a href="get-involved.html">Get Involved</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section class="intro">
-        <h1>Our Recycling Campaigns</h1>
-        <p>
-          From neighborhood cleanups to electronics drop-off drives, explore our
-          ongoing initiatives and see how our community turns action into
-          measurable change.
-        </p>
+    <main id="main">
+      <section class="page-hero">
+        <img
+          src="https://images.unsplash.com/photo-1758599668932-484f54cdf48f?auto=format&amp;fit=crop&amp;q=75&amp;w=1600"
+          alt="Volunteers collecting trash along a riverbank"
+          fetchpriority="high"
+        />
+        <div class="page-hero-text">
+          <span class="eyebrow">Events</span>
+          <h1>Our Recycling Campaigns</h1>
+          <p>
+            From neighborhood cleanups to electronics drop-off drives, explore
+            our initiatives and see how our community turns action into change.
+          </p>
+        </div>
       </section>
 
-      <!-- Campaign Cards (4 Cards) -->
-      <section class="cards" aria-label="Featured Campaigns">
-        <article class="card">
-          <img
-            src="images/campaign1.jpg"
-            alt="Volunteers collecting plastic bottles along a riverbank"
-          />
-          <div class="card-body">
-            <span class="campaign-date">October 18, 2026</span>
-            <h2>Clean Rivers Plastic Drive</h2>
-            <p>
-              A weekend riverfront cleanup focused on recovering single-use
-              plastics and sorting PET bottles for local recycling partners.
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img
-            src="images/campaign2.jpg"
-            alt="Box filled with old smartphones, cables, and laptops for recycling"
-          />
-          <div class="card-body">
-            <span class="campaign-date">November 05, 2026</span>
-            <h2>Safe E-Waste Drop-Off</h2>
-            <p>
-              Bring old phones, chargers, batteries, and broken laptops to our
-              central hub for safe dismantling and precious metal recovery.
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img
-            src="images/campaign3.jpg"
-            alt="Students planting saplings and learning about composting at school"
-          />
-          <div class="card-body">
-            <span class="campaign-date">November 22, 2026</span>
-            <h2>Zero-Waste Campus Challenge</h2>
-            <p>
-              Partnering with local schools to set up three-bin sorting stations
-              and student-led organic composting gardens.
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img
-            src="images/campaign4.jpg"
-            alt="Community members swapping clothes and glass jars at a weekend market"
-          />
-          <div class="card-body">
-            <span class="campaign-date">December 12, 2026</span>
-            <h2>Neighborhood Swap &amp; Reuse Fair</h2>
-            <p>
-              Give pre-loved books, clothes, and glass containers a second life
-              before they ever enter the waste stream.
-            </p>
-          </div>
-        </article>
+      <section class="section" aria-label="Featured Campaigns">
+        <div class="section-head reveal">
+          <span class="eyebrow">Featured</span>
+          <h2>Campaigns &amp; events</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1758599668932-484f54cdf48f?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+                alt="Volunteers collecting trash along a riverbank"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-body">
+              <span class="campaign-date">October 18, 2026</span>
+              <h3>Clean Rivers Plastic Drive</h3>
+              <p>
+                A weekend riverfront cleanup focused on recovering single-use
+                plastics and sorting PET bottles for local recycling partners.
+              </p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1712600096342-0445dbb13c20?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+                alt="A broken mobile phone"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-body">
+              <span class="campaign-date">November 05, 2026</span>
+              <h3>Safe E-Waste Drop-Off</h3>
+              <p>
+                Bring old phones, chargers, batteries, and broken laptops to our
+                central hub for safe dismantling and precious metal recovery.
+              </p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1767457108672-79c6dd48a165?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+                alt="A young green seedling growing from dark soil"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-body">
+              <span class="campaign-date">November 22, 2026</span>
+              <h3>Zero-Waste Campus Challenge</h3>
+              <p>
+                Partnering with local schools to set up three-bin sorting
+                stations and student-led organic composting gardens.
+              </p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1709916306473-429270ca4448?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+                alt="A person holding a jacket on a clothes rack"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-body">
+              <span class="campaign-date">December 12, 2026</span>
+              <h3>Neighborhood Swap &amp; Reuse Fair</h3>
+              <p>
+                Give pre-loved books, clothes, and glass containers a second
+                life before they ever enter the waste stream.
+              </p>
+            </div>
+          </article>
+        </div>
       </section>
 
-      <!-- Campaign Gallery -->
-      <section class="intro">
-        <h2>Community Action Gallery</h2>
-        <p>
-          Snapshots from recent sorting workshops, school visits, and volunteer
-          collection days.
-        </p>
+      <section class="section">
+        <div class="section-head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2>Community Action Gallery</h2>
+          <p>Sorting, cleanups and volunteering in action.</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1758599669016-acedd3942ca2?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="People cleaning trash from a riverbank with a blue bag"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="Four different coloured bins beside a grey wall"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1758599668408-dfb4a7ed22c0?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="Volunteers cleaning up litter in a forest"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="A group stacking hands in colourful sweaters"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1758599669008-fb6f8eda6f53?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="A person picking up a plastic bottle near water"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1783028104792-8506735c0383?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="Volunteers organising items under a blue tent"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1777537915230-be1d2ab6a63f?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="Five colourful recycling bins in front of a green hedge"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="reveal">
+            <img
+              src="https://images.unsplash.com/photo-1758599668429-121d54188b9c?auto=format&amp;fit=crop&amp;q=75&amp;w=900"
+              alt="Volunteers cleaning a park with blue trash bags"
+              loading="lazy"
+            />
+          </figure>
+        </div>
       </section>
 
-      <section class="gallery" aria-label="Campaign Photo Gallery">
-        <img
-          src="images/gallery1.jpg"
-          alt="Volunteers loading sorted cardboard boxes into a recycling van"
-        />
-        <img
-          src="images/gallery2.jpg"
-          alt="Close-up of color-coded recycling bins for paper, glass, and plastic"
-        />
-        <img
-          src="images/gallery3.jpg"
-          alt="Community workshop demonstrating how to rinse and flatten containers"
-        />
-        <img
-          src="images/gallery4.jpg"
-          alt="Group of smiling EcoLoop volunteers after a neighborhood cleanup"
-        />
+      <section class="cta reveal">
+        <h2>Ready to close the loop?</h2>
+        <p>One pledge, a few small habits, and a cleaner neighbourhood.</p>
+        <a href="get-involved.html" class="btn btn-light">Take the Pledge</a>
       </section>
     </main>
 
-    <footer>
-      <p>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">EcoLoop</p>
+          <p>Together for a cleaner, greener tomorrow.</p>
+        </div>
+        <nav aria-label="Footer Navigation">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="why-recycle.html">Why Recycle</a></li>
+            <li><a href="guide.html">Recycling Guide</a></li>
+            <li><a href="campaigns.html">Campaigns</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Sorting Hub</h2>
+          <p>
+            42 Greenbelt Avenue, Suite 104<br />Kathmandu 44600<br />hello@ecoloop.org<br />+977-01-5550192
+          </p>
+        </div>
+      </div>
+      <p class="copy">
         &copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.
       </p>
-      <p>Together for a cleaner, greener tomorrow.</p>
     </footer>
   </body>
 </html>

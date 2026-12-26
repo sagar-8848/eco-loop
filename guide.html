@@ -4,112 +4,105 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Recycling Guide | EcoLoop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="EcoLoop logo">
+      <img src="images/logo.svg" alt="" width="42" height="42">
       <span>EcoLoop</span>
     </a>
-    <nav aria-label="Primary Navigation">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Main Navigation">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="why-recycle.html">Why Recycle?</a></li>
-        <li><a href="guide.html" aria-current="page">Recycling Guide</a></li>
-        <li><a href="campaigns.html">Campaigns</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="why-recycle.html">Why Recycle</a></li>
+          <li><a href="guide.html" aria-current="page">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="intro">
-      <h1>Practical Recycling Guide</h1>
-      <p>
-        Putting the right item in the right bin keeps loads clean and prevents contamination. Use the
-        guide below and watch the short walkthrough video to prepare common materials properly.
-      </p>
+  <main id="main">
+    <section class="page-hero">
+      <img src="https://images.unsplash.com/photo-1777537915230-be1d2ab6a63f?auto=format&amp;fit=crop&amp;q=75&amp;w=1600" alt="Five colourful recycling bins in front of a green hedge" fetchpriority="high">
+      <div class="page-hero-text">
+        <span class="eyebrow">Sort it right</span>
+        <h1>Practical Recycling Guide</h1>
+        <p>Putting the right item in the right bin keeps loads clean and prevents contamination. Use the guide below and watch the short walkthrough video.</p>
+      </div>
     </section>
 
-    <section>
-      <h2>Material Sorting Reference</h2>
+    <section class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Reference</span>
+        <h2>Material Sorting Reference</h2>
+      </div>
+      <div class="search">
+        <label for="filter">Search for an item</label>
+        <input type="search" id="filter" placeholder="Try bottle, phone or cardboard">
+      </div>
       <table>
         <caption>EcoLoop Household Material Sorting Guide</caption>
         <thead>
-          <tr>
-            <th scope="col">Material</th>
-            <th scope="col">Bin</th>
-            <th scope="col">How to Prepare</th>
-            <th scope="col">Examples</th>
-          </tr>
+          <tr><th scope="col">Material</th><th scope="col">Bin</th><th scope="col">How to Prepare</th><th scope="col">Examples</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td>Paper</td>
-            <td>Blue Recycling Bin</td>
-            <td>Keep clean and dry; flatten cardboard boxes and remove plastic tape or liners.</td>
-            <td>Newspapers, magazines, cardboard boxes, office paper, paper bags</td>
-          </tr>
-          <tr>
-            <td>Plastic</td>
-            <td>Yellow Recycling Bin</td>
-            <td>Empty completely and give food or drink containers a quick rinse; leave caps on if local rules allow.</td>
-            <td>Water and drink bottles, shampoo bottles, food tubs, rigid containers</td>
-          </tr>
-          <tr>
-            <td>Glass</td>
-            <td>Green Glass Bin</td>
-            <td>Rinse out residue and remove metal or cork stoppers; do not place broken window glass in the bin.</td>
-            <td>Glass jars, beverage bottles, condiment containers</td>
-          </tr>
-          <tr>
-            <td>Metal</td>
-            <td>Yellow Recycling Bin</td>
-            <td>Rinse food tins and drink cans; crush cans gently if helpful and keep sharp lids tucked safely.</td>
-            <td>Aluminium drink cans, steel food tins, clean foil trays</td>
-          </tr>
-          <tr>
-            <td>Organic</td>
-            <td>Brown Compost Bin</td>
-            <td>Collect kitchen scraps and yard trimmings without plastic bags unless compostable liners are accepted.</td>
-            <td>Fruit and vegetable peels, coffee grounds, tea bags, leaves, garden trimmings</td>
-          </tr>
-          <tr>
-            <td>E-waste</td>
-            <td>Designated E-Waste Drop-off</td>
-            <td>Back up and wipe personal data if possible, remove loose batteries where safe, and bring intact items to drop-off points.</td>
-            <td>Old phones, chargers, cables, small appliances, keyboards, batteries</td>
-          </tr>
+          <tr style="--bin:#1565c0"><th scope="row">Paper</th><td data-label="Bin">Blue Recycling Bin</td><td data-label="How to prepare">Keep clean and dry; flatten cardboard boxes and remove plastic tape or liners.</td><td data-label="Examples">Newspapers, magazines, cardboard boxes, office paper, paper bags</td></tr>
+          <tr style="--bin:#f9a825"><th scope="row">Plastic</th><td data-label="Bin">Yellow Recycling Bin</td><td data-label="How to prepare">Empty completely and give food or drink containers a quick rinse; leave caps on if local rules allow.</td><td data-label="Examples">Water and drink bottles, shampoo bottles, food tubs, rigid containers</td></tr>
+          <tr style="--bin:#2e7d32"><th scope="row">Glass</th><td data-label="Bin">Green Glass Bin</td><td data-label="How to prepare">Rinse out residue and remove metal or cork stoppers; do not place broken window glass in the bin.</td><td data-label="Examples">Glass jars, beverage bottles, condiment containers</td></tr>
+          <tr style="--bin:#f9a825"><th scope="row">Metal</th><td data-label="Bin">Yellow Recycling Bin</td><td data-label="How to prepare">Rinse food tins and drink cans; crush cans gently if helpful and keep sharp lids tucked safely.</td><td data-label="Examples">Aluminium drink cans, steel food tins, clean foil trays</td></tr>
+          <tr style="--bin:#795548"><th scope="row">Organic</th><td data-label="Bin">Brown Compost Bin</td><td data-label="How to prepare">Collect kitchen scraps and yard trimmings without plastic bags unless compostable liners are accepted.</td><td data-label="Examples">Fruit and vegetable peels, coffee grounds, tea bags, leaves, garden trimmings</td></tr>
+          <tr style="--bin:#616161"><th scope="row">E-waste</th><td data-label="Bin">Designated E-Waste Drop-off</td><td data-label="How to prepare">Back up and wipe personal data if possible, remove loose batteries where safe, and bring intact items to drop-off points.</td><td data-label="Examples">Old phones, chargers, cables, small appliances, keyboards, batteries</td></tr>
         </tbody>
       </table>
+      <p id="no-match" role="status" hidden>No match found. Ask us on the contact page.</p>
     </section>
 
-    <section>
-      <h2>Video Walkthrough: Sorting Without Contamination</h2>
-      <p>
-        Watch this short guide from EcoLoop to see simple habits that keep recycling streams clean.
-      </p>
-      <video controls preload="metadata">
+    <section class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Watch</span>
+        <h2>Video Walkthrough: Sorting Without Contamination</h2>
+        <p>Watch this short guide to see which bin each material belongs in.</p>
+      </div>
+      <video controls preload="metadata" poster="images/video-poster.jpg">
         <source src="media/recycling.mp4" type="video/mp4">
         Your browser does not support the HTML5 video tag. You can still use the sorting table above.
       </video>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 EcoLoop. All rights reserved.</p>
-    <nav aria-label="Footer Navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="why-recycle.html">Why Recycle?</a></li>
-        <li><a href="guide.html">Recycling Guide</a></li>
-        <li><a href="campaigns.html">Campaigns</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">EcoLoop</p>
+        <p>Together for a cleaner, greener tomorrow.</p>
+      </div>
+      <nav aria-label="Footer Navigation">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="why-recycle.html">Why Recycle</a></li>
+          <li><a href="guide.html">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Sorting Hub</h2>
+        <p>42 Greenbelt Avenue, Suite 104<br>Kathmandu 44600<br>hello@ecoloop.org<br>+977-01-5550192</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.</p>
   </footer>
 </body>
 </html>

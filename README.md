@@ -32,5 +32,7 @@ ecoloop/
 ├── SOURCES.md
 ├── css/
 │   └── style.css
+├── js/
+│   └── script.js
 ├── images/
 └── media/

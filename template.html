@@ -4,43 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Title | EcoLoop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Shared Header & Navigation -->
-  <header>
-    <div class="logo">
-      <a href="index.html">
-        <img src="images/logo.png" alt="EcoLoop Leaf and Recycle Logo">
-        <span>EcoLoop</span>
-      </a>
-    </div>
-    <nav aria-label="Main Navigation">
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="" width="42" height="42">
+      <span>EcoLoop</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Main Navigation">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="why-recycle.html">Why Recycle</a></li>
-        <li><a href="guide.html">Recycling Guide</a></li>
-        <li><a href="campaigns.html">Campaigns</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="why-recycle.html">Why Recycle</a></li>
+          <li><a href="guide.html">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- Main Page Content Goes Here -->
-  <main>
-    <section class="intro">
+  <main id="main">
+    <section class="section" style="padding-top:60px">
       <h1>Page Heading</h1>
       <p>Replace this section with your page content.</p>
     </section>
   </main>
 
-  <!-- Shared Footer -->
-  <footer>
-    <p>&copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.</p>
-    <p>Together for a cleaner, greener tomorrow.</p>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">EcoLoop</p>
+        <p>Together for a cleaner, greener tomorrow.</p>
+      </div>
+      <nav aria-label="Footer Navigation">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="why-recycle.html">Why Recycle</a></li>
+          <li><a href="guide.html">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Sorting Hub</h2>
+        <p>42 Greenbelt Avenue, Suite 104<br>Kathmandu 44600<br>hello@ecoloop.org<br>+977-01-5550192</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.</p>
   </footer>
-
 </body>
 </html>

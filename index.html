@@ -1,22 +1,156 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EcoLoop | Rethink Waste, Renew Our Future</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header>
-      <div class="logo">
-        <a href="index.html">
-          <img src="images/logo.png" alt="EcoLoop Leaf and Recycle Logo" />
-          <span>EcoLoop</span>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoLoop | Rethink Waste, Renew Our Future</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="" width="42" height="42">
+      <span>EcoLoop</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Main Navigation">
+      <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="why-recycle.html">Why Recycle</a></li>
+          <li><a href="guide.html">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1758599668429-121d54188b9c?auto=format&amp;fit=crop&amp;q=75&amp;w=2000" alt="Volunteers cleaning a park with blue trash bags" fetchpriority="high">
+      <div class="hero-content">
+        <span class="eyebrow">Community recycling in Kathmandu</span>
+        <h1>Small Habits. <em>Massive</em> Environmental Impact.</h1>
+        <p>Join thousands of neighbours turning everyday household waste into sustainable resources for a cleaner community.</p>
+        <div class="actions">
+          <a href="get-involved.html" class="btn">Take the Pledge</a>
+          <a href="guide.html" class="btn btn-ghost">Sorting Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Our Community Impact">
+      <div class="stat-box">
+        <h3><span data-count="480">480</span>+ Tonnes</h3>
+        <p>Paper, plastic, glass, and e-waste diverted from local landfills since 2023.</p>
+      </div>
+      <div class="stat-box">
+        <h3><span data-count="1250">1,250</span>+ Volunteers</h3>
+        <p>Active community members leading weekend cleanups and sorting hubs.</p>
+      </div>
+      <div class="stat-box">
+        <h3><span data-count="42">42</span> Schools</h3>
+        <p>Partner institutions equipped with zero-waste bins and student eco-clubs.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div><span>Reduce</span><span>Reuse</span><span>Recycle</span><span>Compost</span><span>Repair</span><span>Renew</span><span>Reduce</span><span>Reuse</span><span>Recycle</span><span>Compost</span><span>Repair</span><span>Renew</span></div></div>
+
+    <section class="section split intro">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1783028104792-8506735c0383?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="Volunteers organising items under a blue tent" loading="lazy"></div>
+      <div class="reveal">
+        <span class="eyebrow">Who we are</span>
+        <h2>Welcome to EcoLoop</h2>
+        <p>EcoLoop is a grassroots environmental and recycling organization dedicated to making waste sorting simple, accessible, and rewarding. Through local collection drives, school workshops, and clear sorting guides, we help households keep reusable materials out of landfills and in the circular economy.</p>
+        <a href="why-recycle.html" class="btn">Why it matters</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Start here</span>
+        <h2>Choose your next step</h2>
+      </div>
+      <div class="tiles">
+        <a class="tile reveal" href="why-recycle.html">
+          <img src="https://images.unsplash.com/photo-1758599669008-fb6f8eda6f53?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="A person picking up a plastic bottle near water" loading="lazy">
+          <span><strong>Why Recycle</strong>See what your sorting actually saves.</span>
+        </a>
+        <a class="tile reveal" href="guide.html">
+          <img src="https://images.unsplash.com/photo-1777537915230-be1d2ab6a63f?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="Five colourful recycling bins in front of a green hedge" loading="lazy">
+          <span><strong>Recycling Guide</strong>Find the right bin for every item.</span>
+        </a>
+        <a class="tile reveal" href="get-involved.html">
+          <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="A group stacking hands in colourful sweaters" loading="lazy">
+          <span><strong>Get Involved</strong>Volunteer and take the pledge.</span>
         </a>
       </div>
-      <nav aria-label="Main Navigation">
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Take action</span>
+        <h2>Our campaigns</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1758599668932-484f54cdf48f?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="Volunteers collecting trash along a riverbank" loading="lazy"></div>
+          <div class="card-body">
+            <span class="campaign-date">October 18, 2026</span>
+            <h3>Clean Rivers Plastic Drive</h3>
+            <p>A weekend riverfront cleanup focused on recovering single-use plastics and sorting PET bottles for local recycling partners.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1712600096342-0445dbb13c20?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="A broken mobile phone" loading="lazy"></div>
+          <div class="card-body">
+            <span class="campaign-date">November 05, 2026</span>
+            <h3>Safe E-Waste Drop-Off</h3>
+            <p>Bring old phones, chargers, batteries, and broken laptops to our central hub for safe dismantling and precious metal recovery.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1767457108672-79c6dd48a165?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="A young green seedling growing from dark soil" loading="lazy"></div>
+          <div class="card-body">
+            <span class="campaign-date">November 22, 2026</span>
+            <h3>Zero-Waste Campus Challenge</h3>
+            <p>Partnering with local schools to set up three-bin sorting stations and student-led organic composting gardens.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1709916306473-429270ca4448?auto=format&amp;fit=crop&amp;q=75&amp;w=900" alt="A person holding a jacket on a clothes rack" loading="lazy"></div>
+          <div class="card-body">
+            <span class="campaign-date">December 12, 2026</span>
+            <h3>Neighborhood Swap &amp; Reuse Fair</h3>
+            <p>Give pre-loved books, clothes, and glass containers a second life before they ever enter the waste stream.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta reveal">
+      <h2>Ready to close the loop?</h2>
+      <p>One pledge, a few small habits, and a cleaner neighbourhood.</p>
+      <a href="get-involved.html" class="btn btn-light">Take the Pledge</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">EcoLoop</p>
+        <p>Together for a cleaner, greener tomorrow.</p>
+      </div>
+      <nav aria-label="Footer Navigation">
+        <h2>Explore</h2>
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="why-recycle.html">Why Recycle</a></li>
           <li><a href="guide.html">Recycling Guide</a></li>
           <li><a href="campaigns.html">Campaigns</a></li>
@@ -24,69 +158,12 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-    </header>
-
-    <main>
-      <!-- Hero Section -->
-      <section class="hero">
-        <div class="hero-content">
-          <h1>Small Habits. Massive Environmental Impact.</h1>
-          <p>
-            Join thousands of neighbours turning everyday household waste into
-            sustainable resources for a cleaner community.
-          </p>
-          <a href="get-involved.html" class="btn">Take the Pledge</a>
-        </div>
-        <div class="hero-image">
-          <img
-            src="images/hero.jpg"
-            alt="Volunteers sorting recyclable bottles and cardboard in a sunny community park"
-          />
-        </div>
-      </section>
-
-      <!-- Introduction Section -->
-      <section class="intro">
-        <h2>Welcome to EcoLoop</h2>
-        <p>
-          EcoLoop is a grassroots environmental and recycling organization
-          dedicated to making waste sorting simple, accessible, and rewarding.
-          Through local collection drives, school workshops, and clear sorting
-          guides, we help households keep reusable materials out of landfills
-          and in the circular economy.
-        </p>
-      </section>
-
-      <!-- Impact Stats Section -->
-      <section class="stats" aria-label="Our Community Impact">
-        <div class="stat-box">
-          <h3>480+ Tonnes</h3>
-          <p>
-            Paper, plastic, glass, and e-waste diverted from local landfills
-            since 2023.
-          </p>
-        </div>
-        <div class="stat-box">
-          <h3>1,250+ Volunteers</h3>
-          <p>
-            Active community members leading weekend cleanups and sorting hubs.
-          </p>
-        </div>
-        <div class="stat-box">
-          <h3>42 Schools</h3>
-          <p>
-            Partner institutions equipped with zero-waste bins and student
-            eco-clubs.
-          </p>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <p>
-        &copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.
-      </p>
-      <p>Together for a cleaner, greener tomorrow.</p>
-    </footer>
-  </body>
+      <div>
+        <h2>Sorting Hub</h2>
+        <p>42 Greenbelt Avenue, Suite 104<br>Kathmandu 44600<br>hello@ecoloop.org<br>+977-01-5550192</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.</p>
+  </footer>
+</body>
 </html>

@@ -1,92 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why Recycle? | EcoLoop</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header>
-    <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="EcoLoop logo">
-      <span>EcoLoop</span>
-    </a>
-    <nav aria-label="Primary Navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="why-recycle.html" aria-current="page">Why Recycle?</a></li>
-        <li><a href="guide.html">Recycling Guide</a></li>
-        <li><a href="campaigns.html">Campaigns</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why Recycle? | EcoLoop</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-  <main>
-    <section class="intro">
-      <h1>Why Recycling Matters for Our Planet</h1>
-      <p>
-        Every day, households and businesses generate vast amounts of waste that can otherwise be
-        recovered and turned into useful materials. EcoLoop helps communities see recycling not as an
-        afterthought, but as a practical way to conserve natural resources, cut pollution, and build
-        cleaner neighbourhoods for future generations.
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="42" height="42" />
+        <span>EcoLoop</span>
+      </a>
+      <button
+        class="menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="why-recycle.html" aria-current="page">Why Recycle</a>
+          </li>
+          <li><a href="guide.html">Recycling Guide</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <img
+          src="https://images.unsplash.com/photo-1758599668408-dfb4a7ed22c0?auto=format&amp;fit=crop&amp;q=75&amp;w=1600"
+          alt="Volunteers cleaning up litter in a forest"
+          fetchpriority="high"
+        />
+        <div class="page-hero-text">
+          <span class="eyebrow">Why it matters</span>
+          <h1>Why Recycling Matters for Our Planet</h1>
+          <p>
+            Every day, households and businesses generate vast amounts of waste
+            that can otherwise be recovered and turned into useful materials.
+            EcoLoop helps communities see recycling as a practical way to
+            conserve natural resources, cut pollution, and build cleaner
+            neighbourhoods.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head reveal">
+          <span class="eyebrow">Benefits</span>
+          <h2>Key Benefits of Recycling</h2>
+        </div>
+        <ul class="benefits">
+          <li class="reveal">
+            <span class="num">01</span>
+            <h3>Conserves Natural Resources</h3>
+            <p>
+              Reprocessing paper, metals, and plastics reduces the need to cut
+              down forests, mine raw ores, and extract new fossil fuels.
+            </p>
+          </li>
+          <li class="reveal">
+            <span class="num">02</span>
+            <h3>Saves Energy and Lowers Emissions</h3>
+            <p>
+              Manufacturing products from recycled materials typically takes
+              less energy than starting from raw materials, helping reduce
+              greenhouse gas emissions.
+            </p>
+          </li>
+          <li class="reveal">
+            <span class="num">03</span>
+            <h3>Reduces Landfill Pressure</h3>
+            <p>
+              Keeping recyclable and organic materials out of landfills extends
+              landfill lifespan and lowers the risk of soil and water runoff
+              pollution.
+            </p>
+          </li>
+          <li class="reveal">
+            <span class="num">04</span>
+            <h3>Supports Green Local Jobs</h3>
+            <p>
+              Collection, sorting, reprocessing, and community education
+              programmes create steady employment across local economies.
+            </p>
+          </li>
+          <li class="reveal">
+            <span class="num">05</span>
+            <h3>Protects Wildlife and Waterways</h3>
+            <p>
+              Preventing plastic and packaging waste from escaping into rivers
+              and oceans protects marine and land habitats.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section infographics">
+        <div class="section-head reveal">
+          <span class="eyebrow">Infographics</span>
+          <h2>Visualising the Impact</h2>
+        </div>
+        <figure class="reveal">
+          <ol class="loop">
+            <li style="--i: 0">
+              <b>Sort</b><span>Separate items at home</span>
+            </li>
+            <li style="--i: 1">
+              <b>Collect</b><span>Bins go to the hub</span>
+            </li>
+            <li style="--i: 2">
+              <b>Process</b><span>Cleaned and reprocessed</span>
+            </li>
+            <li style="--i: 3">
+              <b>Reuse</b><span>Back as new products</span>
+            </li>
+          </ol>
+          <figcaption>
+            How clean, sorted materials move from household bins to new
+            products.
+          </figcaption>
+        </figure>
+        <figure class="reveal">
+          <ol class="pyramid">
+            <li style="--w: 100%">
+              <b>Reduce</b><span>Buy and waste less</span>
+            </li>
+            <li style="--w: 86%"><b>Reuse</b><span>Use it again</span></li>
+            <li style="--w: 72%">
+              <b>Recycle</b><span>Turn it into something new</span>
+            </li>
+            <li style="--w: 58%"><b>Dispose</b><span>Last option</span></li>
+          </ol>
+          <figcaption>
+            The waste hierarchy: start at the top and dispose only as a last
+            resort.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="cta reveal">
+        <h2>Ready to close the loop?</h2>
+        <p>One pledge, a few small habits, and a cleaner neighbourhood.</p>
+        <a href="get-involved.html" class="btn btn-light">Take the Pledge</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">EcoLoop</p>
+          <p>Together for a cleaner, greener tomorrow.</p>
+        </div>
+        <nav aria-label="Footer Navigation">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="why-recycle.html">Why Recycle</a></li>
+            <li><a href="guide.html">Recycling Guide</a></li>
+            <li><a href="campaigns.html">Campaigns</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Sorting Hub</h2>
+          <p>
+            42 Greenbelt Avenue, Suite 104<br />Kathmandu 44600<br />hello@ecoloop.org<br />+977-01-5550192
+          </p>
+        </div>
+      </div>
+      <p class="copy">
+        &copy; 2026 EcoLoop Community Recycling Initiative. All rights reserved.
       </p>
-    </section>
-
-    <section>
-      <h2>Key Benefits of Recycling</h2>
-      <ul>
-        <li>
-          <strong>Conserves Natural Resources:</strong> Reprocessing paper, metals, and plastics reduces
-          the need to cut down forests, mine raw ores, and extract new fossil fuels.
-        </li>
-        <li>
-          <strong>Saves Energy and Lowers Emissions:</strong> Manufacturing products from recycled
-          materials typically takes less energy than starting from raw materials, helping reduce
-          greenhouse gas emissions.
-        </li>
-        <li>
-          <strong>Reduces Landfill Pressure:</strong> Keeping recyclable and organic materials out of
-          landfills extends landfill lifespan and lowers the risk of soil and water runoff pollution.
-        </li>
-        <li>
-          <strong>Supports Green Local Jobs:</strong> Collection, sorting, reprocessing, and community
-          education programmes create steady employment across local economies.
-        </li>
-        <li>
-          <strong>Protects Wildlife and Waterways:</strong> Preventing plastic and packaging waste from
-          escaping into rivers and oceans protects marine and land habitats.
-        </li>
-      </ul>
-    </section>
-
-    <section class="infographics">
-      <h2>Visualising the Impact</h2>
-      <figure>
-        <img src="images/infographic1.jpg" alt="Infographic showing how everyday household items move through collection, sorting, and reuse">
-        <figcaption>How clean, sorted materials move from household bins to new products.</figcaption>
-      </figure>
-      <figure>
-        <img src="images/infographic2.jpg" alt="Infographic comparing energy savings and waste reduction from regular recycling">
-        <figcaption>Energy saved and waste diverted when communities recycle consistently.</figcaption>
-      </figure>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 EcoLoop. All rights reserved.</p>
-    <nav aria-label="Footer Navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="why-recycle.html">Why Recycle?</a></li>
-        <li><a href="guide.html">Recycling Guide</a></li>
-        <li><a href="campaigns.html">Campaigns</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
